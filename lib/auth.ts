@@ -20,7 +20,7 @@ export const authOptions: NextAuthOptions = {
         if (!user) return null;
         const valid = await bcrypt.compare(credentials.password, user.password);
         if (!valid) return null;
-        return { id: user._id.toString(), email: user.email, name: user.name };
+       return { id: user._id!.toString(), email: user.email, name: user.name }
       }
     })
   ],
