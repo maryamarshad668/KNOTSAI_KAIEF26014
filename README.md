@@ -6,7 +6,7 @@ Built as the Day 14–20 Capstone for the AI Engineering Foundations course.
 
 ## Live Demo
 
-- **Deployed App:** [knotsai-kaief-26014.vercel.app]
+- **Deployed App:** [https://knotsai-kaief-26014.vercel.app]
 - **Demo Video:** [https://drive.google.com/drive/folders/1_CcyX7WW63_fKR1ezkfiolmkirsQa5Pz?usp=sharing]
 - **Repository:** `https://github.com/maryamarshad668/KNOTSAI_KAIEF26014`
 
